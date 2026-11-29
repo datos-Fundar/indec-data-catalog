@@ -12815,7 +12815,7 @@
     "agrupamiento": "Autoservicios mayoristas",
     "archivos": [
       {
-        "nombre_archivo": "Encuesta de autoservicios mayoristas. Ventas totales a precios constantes y a precios corrientes. Enero 2017- agosto 2026",
+        "nombre_archivo": "Encuesta de autoservicios mayoristas. Ventas totales a precios constantes y a precios corrientes. Enero 2017- septiembre 2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_autoservicios_mayoristas.xlsx"
       },
       {
@@ -12830,8 +12830,8 @@
     "agrupamiento": "Centros de compras",
     "archivos": [
       {
-        "nombre_archivo": "Encuesta nacional de centros de compras. Índices de ventas, ventas totales, locales activos, área bruta locativa y salas cinematográficas. Enero 2017- agosto 2026",
-        "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_compras_10_26.xls"
+        "nombre_archivo": "Encuesta nacional de centros de compras. Índices de ventas, ventas totales, locales activos, área bruta locativa y salas cinematográficas. Enero 2017- septiembre 2026",
+        "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_compras_11_26.xls"
       },
       {
         "nombre_archivo": "Centros de compras. Ventas totales a precios corrientes y a precios constantes, por rubro y jurisdicción. Enero 2015 - agosto 2019",
@@ -12845,8 +12845,8 @@
     "agrupamiento": "Electrodomésticos y artículos para el hogar",
     "archivos": [
       {
-        "nombre_archivo": "Comercios de electrodomésticos y artículos para el hogar. Ventas totales a precios corrientes por jurisdicción y grupo de artículos. Enero 2020-junio 2026",
-        "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_electro_08_26.xls"
+        "nombre_archivo": "Comercios de electrodomésticos y artículos para el hogar. Ventas totales a precios corrientes por jurisdicción y grupo de artículos. Enero 2020-septiembre 2026",
+        "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_electro_11_26.xls"
       },
       {
         "nombre_archivo": "Comercios de electrodomésticos y artículos para el hogar. Ventas totales a precios corrientes por jurisdicción y grupo de artículos. Enero 2015-junio 2023",
@@ -12860,7 +12860,7 @@
     "agrupamiento": "Supermercados",
     "archivos": [
       {
-        "nombre_archivo": "Encuesta de supermercados. Ventas totales a precios constantes y a precios corrientes. Enero 2017- agosto 2026",
+        "nombre_archivo": "Encuesta de supermercados. Ventas totales a precios constantes y a precios corrientes. Enero 2017- septiembre 2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_supermercados.xlsx"
       },
       {
@@ -13814,8 +13814,12 @@
     "agrupamiento": "Maquinaria agrícola",
     "archivos": [
       {
-        "nombre_archivo": "Venta de maquinaria agrícola: unidades vendidas, facturación y precio promedio por unidad",
+        "nombre_archivo": "Venta de maquinaria agrícola: unidades vendidas, facturación y precio promedio por unidad. Años 2016-2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_industria_maquinaria_agricola.xls"
+      },
+      {
+        "nombre_archivo": "Importación de tractores por nomencladores seleccionados, en unidades y en miles de USD. Años 2024-2026",
+        "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_importacion_tractores.xlsx"
       }
     ]
   },
@@ -18245,7 +18249,7 @@
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_turismo_receptivo_total_vias.xlsx"
       },
       {
-        "nombre_archivo": "Turismo receptivo y emisivo. Series original, desestacionalizada y tendencia- ciclo. Vía aérea internacional. Enero 2016-septiembre 2026",
+        "nombre_archivo": "Turismo receptivo y emisivo. Series original, desestacionalizada y tendencia- ciclo. Vía aérea internacional. Enero 2016-octubre 2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/series_eti_via_aerea.xlsx"
       },
       {
@@ -19869,7 +19873,7 @@
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_tur_totalpasos_receptivo_2.xls"
       },
       {
-        "nombre_archivo": "Turismo receptivo y emisivo. Series original, desestacionalizada y tendencia- ciclo. Vía aérea internacional. Enero 2016-septiembre 2026",
+        "nombre_archivo": "Turismo receptivo y emisivo. Series original, desestacionalizada y tendencia- ciclo. Vía aérea internacional. Enero 2016-octubre 2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/series_eti_via_aerea.xlsx"
       },
       {
