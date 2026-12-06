@@ -12388,7 +12388,7 @@
     "agrupamiento": "Accesos a internet",
     "archivos": [
       {
-        "nombre_archivo": "Accesos a internet por tipo de acceso y categoría, según jurisdicción. Enero 2022-junio 2026 (panel de más de 140 informantes)",
+        "nombre_archivo": "Accesos a internet por tipo de acceso y categoría, según jurisdicción. Enero 2022-septiembre 2026 (panel de más de 140 informantes)",
         "url": "https://www.indec.gob.ar/ftp/cuadros/sociedad/serie22_accesos_internet.xlsx"
       },
       {
@@ -13553,19 +13553,19 @@
     "agrupamiento": "Sectores institucionales",
     "archivos": [
       {
-        "nombre_archivo": "Cuentas por sectores institucionales, sector gobierno general. Años 2016-2024",
+        "nombre_archivo": "Cuentas por sectores institucionales, sector gobierno general. Años 2016-2025",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/cuentas_sectores_institucionales.xls"
       },
       {
-        "nombre_archivo": "Formación bruta de capital fijo del sector gobierno general. Serie 2004-2024",
+        "nombre_archivo": "Formación bruta de capital fijo del sector gobierno general. Serie 2004-2025",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/series_fbcf.xls"
       },
       {
-        "nombre_archivo": "Sector sociedades financieras. Cuentas del banco central y de sociedades de depósitos excepto el banco central y fondos del mercado monetario. Años 2016-2024",
+        "nombre_archivo": "Sector sociedades financieras. Cuentas del banco central y de sociedades de depósitos excepto el banco central y fondos del mercado monetario. Años 2016-2025",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/cuentas_sociedades_financieras.xlsx"
       },
       {
-        "nombre_archivo": "Cuentas por sectores institucionales. El resto del mundo. Años 2016-2024",
+        "nombre_archivo": "Cuentas por sectores institucionales. El resto del mundo. Años 2016-2025",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/cuentas_resto_del_mundo.xlsx"
       }
     ]
@@ -15299,7 +15299,7 @@
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_dotacion_apn_cuadro_2_3.xlsx"
       },
       {
-        "nombre_archivo": "serie de datos. Julio 2022-septiembre 2026",
+        "nombre_archivo": "serie de datos. Julio 2022-octubre 2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_dotacion_apn.xlsx"
       },
       {
