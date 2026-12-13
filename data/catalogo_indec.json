@@ -11206,6 +11206,17 @@
   {
     "tema": "Población",
     "subtema": "Grupos poblacionales",
+    "agrupamiento": "Jóvenes",
+    "archivos": [
+      {
+        "nombre_archivo": "cuadros del dosier estadístico La juventud en la Argentina",
+        "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/cuadros_dosier_juventud_2026.xlsx"
+      }
+    ]
+  },
+  {
+    "tema": "Población",
+    "subtema": "Grupos poblacionales",
     "agrupamiento": "Niños",
     "archivos": [
       {
@@ -15446,7 +15457,7 @@
     "agrupamiento": "Servicios públicos",
     "archivos": [
       {
-        "nombre_archivo": "Indicador sintético de servicios públicos:serie original, desestacionalizada y tendencia ciclo, base 2004=100. Números índices y variaciones porcentuales, para el nivel general y por sector de actividad económica (electricidad, gas y agua; recolección de residuos; transporte de pasajeros; transporte de carga; peajes; correo postal; telefonía). Enero de 2012 - agosto de 2026",
+        "nombre_archivo": "Indicador sintético de servicios públicos:serie original, desestacionalizada y tendencia ciclo, base 2004=100. Números índices y variaciones porcentuales, para el nivel general y por sector de actividad económica (electricidad, gas y agua; recolección de residuos; transporte de pasajeros; transporte de carga; peajes; correo postal; telefonía). Enero de 2012 - septiembre de 2026",
         "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_issp_2026.xls"
       }
     ]
